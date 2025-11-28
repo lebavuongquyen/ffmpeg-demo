@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>FFmpeg.wasm Demo</title>
+    <style>
+      #progress-container {
+        width: 480px;
+        height: 20px;
+        background: #eee;
+        border: 1px solid #ccc;
+        margin-top: 10px;
+      }
+      #progress-bar {
+        height: 100%;
+        width: 0%;
+        background: #4caf50;
+        transition: width 0.2s;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Demo FFmpeg.wasm</h1>
+
+    <input type="file" id="uploader" accept="video/*" />
+    <br /><br />
+
+    <button id="run">Cắt video nhanh (0-10s)</button>
+    <button id="download" disabled>Tải video đã cắt</button>
+    <br /><br />
+
+    <button id="extract">Tách âm thanh</button>
+    <button id="download-audio" disabled>Tải file âm thanh</button>
+    <br /><br />
+
+    <video id="player" controls width="480"></video>
+    <p id="log">Chưa tải FFmpeg...</p>
+
+    <div id="progress-container"><div id="progress-bar"></div></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
